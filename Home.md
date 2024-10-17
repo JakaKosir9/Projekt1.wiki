@@ -1,1 +1,3 @@
 # **Videoigerske novice**
+
+Naš projekt je spletna stran z novicami o videoigricah. To temo smo izbrali, ker gaming industrija hitro raste in povezuje tehnologijo, zabavo ter inovacije. Spletna stran bo prikazala najnovejše informacije o igrah, dogodkih in analizah trga. Opazili smo, da v sloveniji manjkajo kakovostni lokalni viri, zato želimo ta del zapolniti in hkrati ponuditi globalne vsebine. Uporabnikom bomo omogočili dostop do pregledov trendov in e-športnih analiz.
